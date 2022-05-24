@@ -44,4 +44,6 @@ Design 1 is set as datum to compare with all the designs. Among all the designs 
 **5.3 PRODUCT ARCHITECTURE**
 
 **5.4 FUNCTION CLUSTERING**
+![170100635-4c61154d-bd8f-4424-a03f-1186ace08c10](https://user-images.githubusercontent.com/105404506/170150562-70a76b41-11c4-4ee7-b88f-9eda6869f3ea.jpg)
 
+**5.5 INTERACTION BETWEEN SUB-SYSTEMS**
